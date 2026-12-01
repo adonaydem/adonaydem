@@ -22,5 +22,5 @@ Hello! I currently work in software, ML & computer vision.
 
 ---
 
-Go down to see my current public repos — projects, experiments, and demos live there.
+Scroll down to see my current public projects.
 
